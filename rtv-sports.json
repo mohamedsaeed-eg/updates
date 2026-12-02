@@ -1,0 +1,50 @@
+[
+ {
+  "n": "العراقية الرياضية",
+  "u": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+  "cc": "IQ",
+  "v": true
+ },
+ {
+  "n": "الكويت الرياضية",
+  "u": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+  "cc": "KW",
+  "v": true
+ },
+ {
+  "n": "الكويت الرياضية بلس",
+  "u": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+  "cc": "KW",
+  "v": true
+ },
+ {
+  "n": "البحرين الرياضية ١",
+  "u": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+  "cc": "BH",
+  "v": true
+ },
+ {
+  "n": "البحرين الرياضية ٢",
+  "u": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+  "cc": "BH",
+  "v": true
+ },
+ {
+  "n": "عُمان الرياضية",
+  "u": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+  "cc": "OM",
+  "v": true
+ },
+ {
+  "n": "الأردن الرياضية",
+  "u": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
+  "cc": "JO",
+  "v": true
+ },
+ {
+  "n": "beIN SPORTS XTRA (مجانية رسمية)",
+  "u": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+  "cc": "QA",
+  "v": true
+ }
+]
