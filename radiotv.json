@@ -1,0 +1,13 @@
+{
+  "program": "radiotv",
+  "name": "راديو وتلفزيون",
+  "platform": "android",
+  "version": "1.9",
+  "versionCode": 10,
+  "published": "2026-12-02T04:43:00Z",
+  "size": 92317101,
+  "sha256": "7ad02f58b506b18eb921dde344870b2788522505d9afc2c45648feb4c2916fc0",
+  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/radiotv-v1.9/radiotv-1.9.apk",
+  "notes": "417 محطة راديو جديدة، قسم ديني مرتب (سني/شيعي/عام/مسيحي)، شيل 102 قناة ميتة، DW عربية، زر تحديث.",
+  "mandatory": false
+}
