@@ -1,0 +1,13 @@
+{
+  "program": "socialmedia-win",
+  "name": "سوشيال ميديا ويندوز",
+  "platform": "windows",
+  "version": "2.1.0",
+  "versionCode": 210,
+  "published": "2026-12-02T15:54:00Z",
+  "size": 214726068,
+  "sha256": "5bd6d850f8558938ef52844e97307d8c72e9abd4ef03b5fd482ce2de9b6c87af",
+  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/socialmedia-v2.1.0/SocialMedia-2.1.0-win.zip",
+  "notes": "زر «اقرأ الجديد» في فيسبوك وإكس، واتساب وتليجرام كطبقة آمنة فوق المواقع الرسمية (مفيش تحميل غير لما تدوس، والملف بيتحفظ باسمه الأصلي في مجلد WhatsApp أو Telegram)، وتحديث من جوه البرنامج: تحديث النسخة + قواعد كل منصة + محرك التحميل yt-dlp.",
+  "mandatory": false
+}
