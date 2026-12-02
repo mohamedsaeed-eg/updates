@@ -1,0 +1,13 @@
+{
+  "program": "radiotv-win",
+  "name": "راديو وتلفزيون (ويندوز)",
+  "platform": "windows",
+  "version": "1.10.0",
+  "versionCode": 110,
+  "published": "2026-12-02T04:43:00Z",
+  "size": 264900560,
+  "sha256": "8ebfedcb552386d5b8aea03e9e0fc8f0ccc426788add659bc71f533762b22334",
+  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/radiotv-win-v1.10.0/radiotv-win-1.10.0.zip",
+  "notes": "نفس محتوى نسخة الأندرويد 1.9، لويندوز.",
+  "mandatory": false
+}
