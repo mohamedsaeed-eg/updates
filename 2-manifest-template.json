@@ -1,0 +1,13 @@
+{
+  "program": "PROGRAM_KEY",
+  "name": "اسم البرنامج",
+  "platform": "windows",
+  "version": "1.0",
+  "versionCode": 1,
+  "published": "2026-12-02T00:00:00Z",
+  "size": 0,
+  "sha256": "",
+  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/PROGRAM_KEY-v1.0/PROGRAM_KEY-1.0.zip",
+  "notes": "",
+  "mandatory": false
+}
