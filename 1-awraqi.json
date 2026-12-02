@@ -1,0 +1,14 @@
+{
+  "program": "awraqi",
+  "name": "أوراقي",
+  "platform": "android",
+  "version": "1.0",
+  "versionCode": 1,
+  "published": "2026-12-02T05:33:00Z",
+  "size": 16045284,
+  "sha256": "b0487ce458e48eb8468f4798ff43345682967c694af567ddc326c5aa2a7219fc",
+  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/awraqi-v1.0/awraqi-1.0.apk",
+  "notes": "النسخة الأولى: تصوير وقراءة الورق أوفلاين بالعربي، حفظ الحقول، بحث بالكلام، تنبيه شهر وأسبوع قبل الانتهاء، نسخة احتياطية مشفرة، مشاركة صورة أو PDF. ملاحظة: أوراقي اتوقف عن التحديث وانتقل كله جوّه برنامج بصير من الإصدار 3.0 — النسخة دي بتفضل شغالة زي ما هي.",
+  "movedTo": "baseer",
+  "mandatory": false
+}
