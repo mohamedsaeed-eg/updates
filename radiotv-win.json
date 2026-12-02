@@ -1,13 +1,13 @@
 {
   "program": "radiotv-win",
-  "name": "راديو وتلفزيون (ويندوز)",
+  "name": "راديو وتلفزيون ويندوز",
   "platform": "windows",
-  "version": "1.10.1",
+  "version": "1.11.0",
   "versionCode": 111,
-  "published": "2026-12-02T04:50:00Z",
-  "size": 265504391,
-  "sha256": "2aff744b2fc7fcfcb59f3ce431c206b75ed8e08f5b1c342ec4fa70535ede5dd2",
-  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/radiotv-win-v1.10.1/radiotv-win-1.10.1.zip",
-  "notes": "إصلاح فحص التحديث لما يفشل، ومحطات وقنوات نسخة 1.10.0.",
+  "published": "2026-12-02T08:37:00Z",
+  "size": 257929776,
+  "sha256": "ad1f71509301875d02f7736982c93ce0599837cd26118ab95418efe0383d4e41",
+  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/radiotv-win-v1.11.0/RadioTV-1.11.0-win.zip",
+  "notes": "8 قنوات رياضية عربية مفتوحة، زرار الجودة بيتحفظ، سؤال عند القفل (خلفية ولا خروج) وأيقونة جنب الساعة، وقايمة الرياضة بتتحدث من النت.",
   "mandatory": false
 }
