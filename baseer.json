@@ -1,0 +1,13 @@
+{
+  "program": "baseer",
+  "name": "بصير",
+  "platform": "android",
+  "version": "3.0",
+  "versionCode": 30,
+  "published": "2026-12-02T08:20:00Z",
+  "size": 111845911,
+  "sha256": "fd9361c771f51ddb121cf300aad99fe67e1c1f9ab8a489ab6b002b6ac75632cc",
+  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/baseer-v3.0/baseer-3.0.apk",
+  "notes": "بصير 3.0: أوراقي بقى جوّه بصير كأيقونة وأمر صوتي، كاميرا ذكية بتوجيه صوتي وتصوير تلقائي (ورقة/وش/أي حاجة)، مرشد صوتي للعناصر، وزرار تحديث وفحص عند الفتح.",
+  "mandatory": false
+}
