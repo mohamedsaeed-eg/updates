@@ -1,0 +1,43 @@
+{
+  "rev": 1,
+  "notes": "الإصدار الأول من قواعد سوشيال ميديا: سيلكتورات القراءة لكل منصة، وعناوين المواقع، والمضيفات المقفولة.",
+  "ytdlp": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe",
+  "readnew": {
+    "fb": [
+      "div[role=\"article\"]",
+      "div[data-pagelet^=\"FeedUnit\"]",
+      "div.feed-shared-update-v2"
+    ],
+    "x": [
+      "article[data-testid=\"tweet\"]"
+    ],
+    "ig": [
+      "article"
+    ],
+    "wa": [
+      "div[role=\"row\"]"
+    ],
+    "tg": [
+      "div[data-mid]",
+      "div[role=\"row\"]"
+    ]
+  },
+  "sites": {
+    "fb": "https://www.facebook.com/",
+    "x": "https://x.com/",
+    "ig": "https://www.instagram.com/",
+    "wa": "https://web.whatsapp.com/",
+    "tg": "https://web.telegram.org/k/",
+    "yt": "https://www.youtube.com/",
+    "tt": "https://www.tiktok.com/",
+    "pv": "https://archive.org/"
+  },
+  "blockHosts": {
+    "wa": [],
+    "tg": [
+      "telesco.pe",
+      "telegram-cdn.org",
+      "cdn-telegram.org"
+    ]
+  }
+}
