@@ -1,0 +1,13 @@
+{
+  "program": "es3afat",
+  "name": "إسعافات ودكاترة المنوفية",
+  "platform": "android",
+  "version": "1.6",
+  "versionCode": 6,
+  "published": "2026-12-05T14:00:00Z",
+  "size": 144442,
+  "sha256": "991fa5f3e1686acdf9d9e56685413ce4f55810fd28ca4a4d8ff72e70967cfcba",
+  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/es3afat-v1.6/es3afat-doctors-menoufia-1.6.apk",
+  "notes": "إسعافات ودكاترة المنوفية 1.6: تصحيح أمان في النزيف الغزير ولدغة الثعبان — النزيف اللي بينطر أو الغزير بقى طوارئ فورية برقم 123 من أول سطر، ولدغة الثعبان بقت طوارئ على طول حتى لو مفيش أعراض.",
+  "mandatory": true
+}
