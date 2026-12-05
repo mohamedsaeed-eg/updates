@@ -1,14 +1,14 @@
 {
-      "program": "qarei",
-      "name": "قارئ",
-      "platform": "android",
-      "version": "1.2",
-      "versionName": "1.2",
-      "versionCode": 3,
-      "published": "2026-12-05T15:44:00Z",
-      "size": 9273619,
-      "sha256": "6554f22dcec257eb0fc096b7bc783ece03e1c1894c76750720478aacb34f77d9",
-      "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/qarei-v1.2/qarei-v1.2.apk",
-      "notes": "قارئ 1.2: ملف أصغر (9 ميجا) وبيشتغل من أندرويد 5.0، وبيقرا الكتب المصورة OCR عربي على الموبايل.",
-      "mandatory": false
+  "program": "qarei",
+  "name": "قارئ",
+  "platform": "android",
+  "version": "1.3",
+  "versionName": "1.3",
+  "versionCode": 4,
+  "published": "2026-12-05T16:10:00Z",
+  "size": 9281811,
+  "sha256": "771b196ced079553a570e8f4e31bc5195a42afffb1b4168fe9b190fc493e669d",
+  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/qarei-v1.3/qarei-v1.3.apk",
+  "notes": "قارئ 1.3: قراية الكتب المصورة والصور بقت أحسن بكتير (تعديل الميل، الإضاءة، التشويش، والتكبير)، ومشاركة صورة على التطبيق فيقراها بصوت، وقارئ ظاهر في «افتح باستخدام» للتكست والـPDF والوورد والصور.",
+  "mandatory": false
 }
