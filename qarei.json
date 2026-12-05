@@ -1,14 +1,13 @@
 {
-  "program": "qarei",
-  "name": "قارئ",
-  "platform": "android",
-  "version": "1.0",
-  "versionName": "1.0",
-  "versionCode": 1,
-  "published": "2026-12-05T02:09:00Z",
-  "size": 2473598,
-  "sha256": "cafb3f4c82c2e35bb8a0334cbc94d0dffd24f7cd50aa472ec61f9aff8ce435b3",
-  "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/qarei-v1.0/qarei-v1.0.apk",
-  "notes": "أول نسخة من قارئ: يفتح تكست ووورد وبي دي إف، يقرا بصوت صفحة صفحة، تسجيل MP3 ومشاركة على واتساب، أوامر صوتية، وبحث بالكلام.",
-  "mandatory": false
+    "program": "qarei",
+    "name": "قارئ",
+    "platform": "android",
+    "version": "1.1",
+    "versionName": "1.1",
+    "versionCode": 2,
+    "published": "2026-12-05T14:03:00Z",  "size": 20730204,
+    "sha256": "9c1876aff88f932895d47416d40403680a142d9056ee682df6d16cf2f6241a43",
+    "url": "https://github.com/mohamedsaeed-eg/updates/releases/download/qarei-v1.1/qarei-v1.1.apk",
+    "notes": "قارئ 1.1: بيقرا الكتب المصورة (OCR عربي على الموبايل)، والبحث والتسجيل ونسخ النص شغالين على الصور كمان.",
+    "mandatory": false
 }
